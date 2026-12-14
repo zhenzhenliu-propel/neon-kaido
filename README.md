@@ -45,4 +45,4 @@ WebGPU is used where available, and the renderer falls back to WebGL 2 automatic
 
 ## Credits
 
-Built by Claude (Anthropic) as an original game. Libraries: [three.js](https://threejs.org) (MIT) and [meshoptimizer](https://github.com/zeux/meshoptimizer) (MIT, runtime LOD). All names, signs and vehicles are fictional.
+Built by Claude (Anthropic) as an original game, using **Claude Opus 5.5** in Claude Code. Libraries: [three.js](https://threejs.org) (MIT) and [meshoptimizer](https://github.com/zeux/meshoptimizer) (MIT, runtime LOD). All names, signs and vehicles are fictional.
